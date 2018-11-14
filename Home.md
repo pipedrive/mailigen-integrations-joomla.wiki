@@ -1,4 +1,10 @@
 ## Documentation for Mailigen Integration for Joomla
-Video Demo
 
-[![IMAGE ALT TEXT](https://raw.githubusercontent.com/Mailigen/joomla_pkg/master/docs/demo-screens/2-mailigen-module-demo1.png)](http://www.youtube.com/watch?v=I68in8u_9ic "Video Title")
+#### Video Demo Part 1
+[Video demo Part 1](https://youtu.be/I68in8u_9ic)
+
+#### Video Demo Part 2
+
+
+#### Documentation 
+[Documentation](https://github.com/Mailigen/joomla_pkg/blob/master/docs/Docs-Mailigen_plugin_for_Joomla.pdf)
