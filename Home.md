@@ -1,4 +1,4 @@
 ## Documentation for Mailigen Integration for Joomla
 Video Demo
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/I68in8u_9ic" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![IMAGE ALT TEXT](https://raw.githubusercontent.com/Mailigen/joomla_pkg/master/docs/demo-screens/2-mailigen-module-demo1.png)](http://www.youtube.com/watch?v=I68in8u_9ic "Video Title")
